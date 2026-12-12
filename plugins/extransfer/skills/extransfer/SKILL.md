@@ -21,10 +21,11 @@ The extransfer MCP server gives you tools that process local files and a tool th
 
 ## Credits
 
-- Without an API key the free tier is 20 credits per network per day. With `EXTRANSFER_API_KEY` set, calls use the credits on that key.
+- Without a key or a login the free tier is 20 credits per network per day. With `EXTRANSFER_API_KEY` set, calls use the credits on that key. Without that variable they use the login on this computer, if there is one.
+- The user logs in with `npx -y @extransfer/mcp@latest login` in a terminal: it opens the browser and waits for them. Running sessions use the login from the next call, no restart needed. `npx -y @extransfer/mcp@latest logout` ends it. Suggest it when a tool says that the login has ended, or when the user wants to use credits of their own. Let the user run it, and never ask for a key in the chat.
 - Never spend credits on something the user did not ask for. Do not run a tool to explore or compare unless asked. Check the tool's cost first when a batch is large, and tell the user if the free allowance is not enough.
 - Failed calls cost nothing.
-- If the free allowance runs out, tell the user and give them the top-up link from the tool's error. Do not set up or change a key yourself.
+- If the free allowance runs out, tell the user and give them the link from the tool's error. Do not log in, log out, or set up or change a key yourself.
 
 ## Care with files
 
