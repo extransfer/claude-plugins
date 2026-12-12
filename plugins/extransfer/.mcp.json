@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "extransfer": {
+      "command": "npx",
+      "args": ["-y", "@extransfer/mcp"],
+      "env": {
+        "EXTRANSFER_API_KEY": "${EXTRANSFER_API_KEY:-}"
+      }
+    }
+  }
+}

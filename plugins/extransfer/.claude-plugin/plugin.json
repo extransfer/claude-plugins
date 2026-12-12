@@ -1,0 +1,12 @@
+{
+  "name": "extransfer",
+  "version": "0.1.0",
+  "description": "extransfer tools for Claude Code: PDF, image, spreadsheet and document tools, and free share links.",
+  "author": {
+    "name": "extransfer",
+    "url": "https://extransfer.com"
+  },
+  "homepage": "https://extransfer.com/api/mcp/",
+  "license": "MIT",
+  "keywords": ["mcp", "pdf", "image", "csv", "file-transfer"]
+}

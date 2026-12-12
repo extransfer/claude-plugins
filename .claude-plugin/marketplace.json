@@ -1,0 +1,15 @@
+{
+  "name": "extransfer",
+  "description": "extransfer tools for Claude Code: PDF, image, spreadsheet and document tools, and free share links.",
+  "owner": {
+    "name": "extransfer",
+    "url": "https://extransfer.com"
+  },
+  "plugins": [
+    {
+      "name": "extransfer",
+      "source": "./plugins/extransfer",
+      "description": "Merge, split and compress PDFs, convert images, clean spreadsheets, and send files as a free share link."
+    }
+  ]
+}
