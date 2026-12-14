@@ -21,25 +21,19 @@ The plugin starts the [`@extransfer/mcp`](https://www.npmjs.com/package/@extrans
 
 ## What it costs
 
-- Sending files is free: up to 20 files and 5 GB per transfer, kept for 7 days. Add a password if you want one.
-- The other tools use credits. Without a key or a login you get 20 free credits per network per day. Light tools cost 1 credit, Office and PDF/A converters 3, AI document summary or translation 5 per document unit. Failed calls cost nothing.
-- Credit packs open soon at [extransfer.com/api](https://extransfer.com/api/).
+- Sending files is free: up to 20 files and 5 GB per transfer, kept for 7 days. Add a password if you want one. A larger transfer, or a link that works longer, costs credits: Claude tells you the price first.
+- The other tools use credits. Without a key or a login you get 20 free credits per network per day. Most tools cost 1 credit, Office and PDF/A converters 3, an AI summary or translation 5 for each 20 pages or 60,000 characters. Failed calls cost nothing.
+- Credit packs: 1,000 credits for 9 USD or 10,000 for 49 USD at [extransfer.com/api](https://extransfer.com/api/), bought once, no account.
 
 ## Use your own credits
 
 Log in once in a terminal. It opens the browser, where you start with a free key or pick one you have:
 
 ```sh
-npx -y @extransfer/mcp@latest login
+npx -y @extransfer/mcp@0.3.0 login
 ```
 
-All your sessions on this computer use the login from their next call, with no key to copy and no restart. `npx -y @extransfer/mcp@latest logout` ends it. This needs `@extransfer/mcp` 0.2.0 or later.
-
-If you would rather use a key directly, export it before starting Claude Code. It is used instead of the login:
-
-```sh
-export EXTRANSFER_API_KEY=exk_your_key
-```
+All your sessions on this computer use the login from their next call, with no key to copy and no restart. `npx -y @extransfer/mcp@0.3.0 logout` ends it.
 
 ## What happens to your files
 

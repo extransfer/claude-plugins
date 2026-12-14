@@ -1,12 +1,23 @@
 {
   "name": "extransfer",
-  "version": "0.2.0",
-  "description": "extransfer tools for Claude Code: PDF, image, spreadsheet and document tools, and free share links.",
+  "displayName": "extransfer",
+  "version": "0.3.0",
+  "description": "Work on PDFs, images, spreadsheets and Office files from Claude Code, and send files to people as a share link.",
   "author": {
     "name": "extransfer",
+    "email": "support@extransfer.com",
     "url": "https://extransfer.com"
   },
   "homepage": "https://extransfer.com/api/mcp/",
+  "repository": "https://github.com/extransfer/claude-plugins",
   "license": "MIT",
-  "keywords": ["mcp", "pdf", "image", "csv", "file-transfer"]
+  "keywords": ["mcp", "pdf", "image", "csv", "file-transfer"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://extransfer.com/api/mcp/",
+  "supportUrl": "https://extransfer.com/contact/",
+  "privacyPolicyUrl": "https://extransfer.com/privacy/",
+  "termsOfServiceUrl": "https://extransfer.com/terms/",
+  "network": {
+    "hosts": ["api.extransfer.com", "*.r2.cloudflarestorage.com", "registry.npmjs.org"]
+  }
 }
