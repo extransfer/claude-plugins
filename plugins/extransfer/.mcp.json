@@ -2,7 +2,7 @@
   "mcpServers": {
     "extransfer": {
       "command": "npx",
-      "args": ["-y", "@extransfer/mcp@0.3.0"]
+      "args": ["-y", "@extransfer/mcp@0.4.0"]
     }
   }
 }

@@ -20,7 +20,7 @@ It needs Claude Code 2.1.275 or later. With an older version, run `/plugin marke
 
 ## What the plugin contains
 
-- A local MCP server, the npm package [`@extransfer/mcp`](https://www.npmjs.com/package/@extransfer/mcp) at exactly version 0.3.0. Claude Code starts it with `npx`, which downloads it from the public npm registry the first time. It needs Node 20.3 or later.
+- A local MCP server, the npm package [`@extransfer/mcp`](https://www.npmjs.com/package/@extransfer/mcp) at exactly version 0.4.0. Claude Code starts it with `npx`, which downloads it from the public npm registry the first time. It needs Node 20.3 or later.
 - One skill that tells Claude when the tools fit and how to use them.
 
 There are no hooks, no commands and no agents.
@@ -47,7 +47,7 @@ Anyone who has a share link can download the files, so set a password for anythi
 Run this once in a terminal. It opens your browser, where you start with a free key or choose one you have.
 
 ```sh
-npx -y @extransfer/mcp@0.3.0 login
+npx -y @extransfer/mcp@0.4.0 login
 ```
 
 To end the login, run the same command with `logout` in place of `login`.

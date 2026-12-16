@@ -30,10 +30,10 @@ The plugin starts the [`@extransfer/mcp`](https://www.npmjs.com/package/@extrans
 Log in once in a terminal. It opens the browser, where you start with a free key or pick one you have:
 
 ```sh
-npx -y @extransfer/mcp@0.3.0 login
+npx -y @extransfer/mcp@0.4.0 login
 ```
 
-All your sessions on this computer use the login from their next call, with no key to copy and no restart. `npx -y @extransfer/mcp@0.3.0 logout` ends it.
+All your sessions on this computer use the login from their next call, with no key to copy and no restart. `npx -y @extransfer/mcp@0.4.0 logout` ends it.
 
 ## What happens to your files
 
